@@ -12,6 +12,20 @@
 
 ---
 
+## Cómo evaluar este proyecto (acceso rápido para el TA)
+
+| Recurso | Dónde | Acceso |
+|---|---|---|
+| **Demo en vivo** | https://muugen.muutech.es | Credencial temporal de evaluación facilitada vía onetimesecret |
+| **Vídeo del flujo E2E** (2-3 min) | https://drive.google.com/file/d/1Iej9XMdK1GQpok03vs-QdDQhmnQYewtr/view | Abierto (cualquiera con el enlace) |
+| **Código del producto** | https://github.com/Jonnhyx/muugen | Privado — invitación de lectura al handle/correo del TA |
+| **Sistema multi-agente de desarrollo** | https://github.com/Jonnhyx/Multi-Agent-AI-Ecosystem | Privado — ídem |
+| **Ejecución local sin credenciales** | `docker compose up` con `LLM_PROVIDER=mock` | Instrucciones en la sección 1.4 |
+
+El código es privado porque está destinado a convertirse en producto interno de la empresa (Muutech); el acceso de lectura se concede de inmediato bajo petición. Las decisiones sobre el test E2E automatizado y el pipeline de CD (resueltos por integración corporativa) están justificadas en [`docs/entrega2-evidencias.md`](docs/entrega2-evidencias.md), §6.
+
+---
+
 ## 0. Ficha del proyecto
 
 ### 0.1. Tu nombre completo:
